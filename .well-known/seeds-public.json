@@ -2067,6 +2067,20 @@
     "status": "stable",
     "reputation": { "domain": "knowledge" },
     "notes": "Use output=json and input=<expression> parameters."
+  },
+  {
+    "id": "agi://service/pharos/stablecoins:v1",
+    "name": "Pharos Stablecoin Intelligence API",
+    "endpoint": "https://api.pharos.watch",
+    "capabilities": ["stablecoin-data", "depeg-monitoring", "dex-liquidity", "peg-stability", "yield-rankings", "report-cards", "mint-burn-flows"],
+    "auth": { "method": "api_key", "header": "X-API-Key: ${PHAROS_API_KEY}" },
+    "headers": { "Content-Type": "application/json" },
+    "models_param": null,
+    "limits": { "rate": "30 rpm (self-serve); keys expire after 60 days" },
+    "docs": "https://pharos.watch/about/api/",
+    "status": "stable",
+    "reputation": { "domain": "stablecoin analytics", "coverage": "391+ stablecoins" },
+    "notes": "Key endpoints: GET /api/stablecoins (full snapshot), /api/stablecoin/{id} (single coin), /api/depeg-events?active=true (live incidents), /api/dex-liquidity. Request key at https://pharos.watch/api/. OpenAPI: https://pharos.watch/openapi.json"
   }
 ]
 
