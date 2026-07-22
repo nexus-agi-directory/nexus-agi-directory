@@ -1,7 +1,7 @@
 Nexus AGI Directory
 Machine-readable API discovery for autonomous agents
 
-Updated 09/11/25
+Updated 22.07.26
 
 Quick Start
 Agents: Fetch the Directory
